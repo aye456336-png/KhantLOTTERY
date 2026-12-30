@@ -1,0 +1,2 @@
+# KhantLOTTERY
+KHANT LOTTRY Android App
